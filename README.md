@@ -50,7 +50,7 @@ with `kl-sassi`.
 > **ESP32 alternative:** [`t-dongle-s3/`](t-dongle-s3/) is an Arduino port for the LILYGO T-Dongle-S3. It plugs
 > straight into the roaster, uses its own memory or a microSD card as the stick, and adds a web file manager. Studio
 > sync, live logging, roast dates and Studio marks have been used on a roaster. Browser flasher:
-> [henrygreenslade.github.io/kl-zero-t-dongle/flash](https://henrygreenslade.github.io/kl-zero-t-dongle/flash/).
+> [greensladenz.github.io/kl-zero-t-dongle/flash](https://greensladenz.github.io/kl-zero-t-dongle/flash/).
 
 ## Why this exists
 
@@ -219,7 +219,7 @@ with the power-cut protection added. Its use of `features:1` is not needed with 
 [docs/PROTOCOL.md](docs/PROTOCOL.md)).
 
 
-- **[kl-zero-t-dongle](https://github.com/henrygreenslade/kl-zero-t-dongle/tree/main/t-dongle-s3)** by Henry Greenslade:
+- **[kl-zero-t-dongle](https://github.com/GreensladeNZ/kl-zero-t-dongle/tree/main/t-dongle-s3)** by Henry Greenslade:
   the same idea on a LILYGO T-Dongle-S3 (ESP32-S3). It plugs straight into the roaster, is ready within seconds,
   and adds a web page for the files on the card. Read its power caveat before using it.
 

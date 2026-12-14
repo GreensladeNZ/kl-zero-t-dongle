@@ -33,7 +33,7 @@ The dongle has to be in **download mode** for flashing: hold the button on the d
 computer, then let go. (In normal use its USB port is the stick, so a computer cannot reach it without the button.)
 
 **In the browser (easiest).** Open the flasher page:
-[henrygreenslade.github.io/kl-zero-t-dongle/flash](https://henrygreenslade.github.io/kl-zero-t-dongle/flash/), click
+[greensladenz.github.io/kl-zero-t-dongle/flash](https://greensladenz.github.io/kl-zero-t-dongle/flash/), click
 **Install**, pick the port (`usbmodem…` on a Mac, `COM…` on Windows) and confirm. When it is done, unplug the
 dongle and plug it in again *without* the button.
 
